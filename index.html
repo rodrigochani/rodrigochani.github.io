@@ -1,0 +1,229 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Rodrigo José Chani · Data Scientist</title>
+<meta name="description" content="Data Scientist working in Python on machine learning and computer vision, with 9 years of experience in geospatial and satellite data.">
+<style>
+  :root{
+    --bg:#f7f7f5; --surface:#ffffff; --ink:#16181d; --muted:#5b6170; --line:#e3e4e8;
+    --accent:#0f6e66; --accent-soft:#e3f1ef; --tag:#f0f1f4;
+  }
+  @media (prefers-color-scheme: dark){
+    :root{ --bg:#111317; --surface:#181b21; --ink:#e9eaee; --muted:#a2a7b3; --line:#2a2e37;
+           --accent:#4cc3b4; --accent-soft:#16302d; --tag:#232731; }
+  }
+  *{box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  body{margin:0;background:var(--bg);color:var(--ink);
+       font:16px/1.6 system-ui,-apple-system,"Segoe UI",Roboto,"Helvetica Neue",Arial,sans-serif}
+  a{color:var(--accent);text-decoration:none}
+  a:hover{text-decoration:underline}
+  .wrap{max-width:1040px;margin:0 auto;padding:0 24px}
+  nav{position:sticky;top:0;z-index:5;background:color-mix(in srgb,var(--bg) 88%,transparent);
+      backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+  nav .wrap{display:flex;justify-content:space-between;align-items:center;height:56px}
+  nav .brand{font-weight:700;color:var(--ink)}
+  nav ul{display:flex;gap:22px;list-style:none;margin:0;padding:0;font-size:15px}
+  nav ul a{color:var(--muted)}
+  header{padding:72px 0 48px}
+  .eyebrow{color:var(--accent);font-weight:600;letter-spacing:.02em;font-size:14px;text-transform:uppercase}
+  h1{font-size:clamp(34px,5vw,52px);line-height:1.1;margin:10px 0 14px;letter-spacing:-.02em}
+  .lead{font-size:19px;color:var(--muted);max-width:720px;margin:0 0 26px}
+  .btns{display:flex;flex-wrap:wrap;gap:10px}
+  .btn{display:inline-block;padding:10px 16px;border-radius:8px;border:1px solid var(--line);
+       background:var(--surface);color:var(--ink);font-weight:600;font-size:15px}
+  .btn.primary{background:var(--accent);border-color:var(--accent);color:#fff}
+  .btn:hover{text-decoration:none;border-color:var(--accent)}
+  .facts{display:flex;flex-wrap:wrap;gap:8px 18px;margin-top:26px;color:var(--muted);font-size:14px}
+  section{padding:44px 0;border-top:1px solid var(--line)}
+  h2{font-size:26px;margin:0 0 6px;letter-spacing:-.01em}
+  .sub{color:var(--muted);margin:0 0 24px}
+  .grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));gap:16px}
+  .card{background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:20px;
+        display:flex;flex-direction:column}
+  .card h3{font-size:18px;margin:0 0 4px;line-height:1.3}
+  .meta{font-size:13px;color:var(--muted);margin-bottom:10px}
+  .card p{margin:0 0 14px;font-size:15px}
+  .tags{display:flex;flex-wrap:wrap;gap:6px;margin-top:auto;padding-top:6px}
+  .tag{background:var(--tag);border-radius:999px;padding:3px 10px;font-size:12.5px;color:var(--muted)}
+  .card .link{margin-top:12px;font-size:14px;font-weight:600}
+  .group-label{font-size:13px;font-weight:700;color:var(--accent);text-transform:uppercase;
+               letter-spacing:.04em;margin:28px 0 12px}
+  .group-label:first-of-type{margin-top:0}
+  .stack{display:grid;grid-template-columns:repeat(auto-fill,minmax(220px,1fr));gap:16px}
+  .stack div{background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:16px}
+  .stack h4{margin:0 0 6px;font-size:15px}
+  .stack p{margin:0;color:var(--muted);font-size:14.5px}
+  .timeline{list-style:none;margin:0;padding:0}
+  .timeline li{display:grid;grid-template-columns:150px 1fr;gap:18px;padding:14px 0;border-bottom:1px solid var(--line)}
+  .timeline li:last-child{border-bottom:0}
+  .when{color:var(--muted);font-size:14px}
+  .timeline strong{display:block}
+  .timeline span{color:var(--muted);font-size:14.5px}
+  footer{padding:40px 0 60px;border-top:1px solid var(--line);color:var(--muted);font-size:14px}
+  @media (max-width:640px){
+    nav ul{display:none}
+    .timeline li{grid-template-columns:1fr;gap:2px}
+    header{padding:48px 0 32px}
+  }
+</style>
+</head>
+<body>
+
+<nav>
+  <div class="wrap">
+    <a class="brand" href="#top">Rodrigo José Chani</a>
+    <ul>
+      <li><a href="#projects">Projects</a></li>
+      <li><a href="#stack">Stack</a></li>
+      <li><a href="#experience">Experience</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+  </div>
+</nav>
+
+<header id="top">
+  <div class="wrap">
+    <div class="eyebrow">Data Scientist · Machine Learning &amp; Computer Vision</div>
+    <h1>Python, machine learning and the data behind it.</h1>
+    <p class="lead">I build data and machine learning solutions in Python, from data preparation and classical models to deep learning and computer vision. I bring 9 years of work with spatial and satellite data.</p>
+    <div class="btns">
+      <a class="btn primary" href="#projects">See projects</a>
+      <a class="btn" href="https://github.com/rodrigochani">GitHub</a>
+      <a class="btn" href="https://www.linkedin.com/in/rodrigo-jos%C3%A9-chani-28b28b161/">LinkedIn</a>
+      <a class="btn" href="mailto:rodrigochani89@gmail.com">Email</a>
+    </div>
+    <div class="facts">
+      <span>San Miguel de Tucumán, Argentina</span>
+      <span>Open to remote and hybrid roles</span>
+      <span>EU citizen (Italian passport)</span>
+    </div>
+  </div>
+</header>
+
+<section id="projects">
+  <div class="wrap">
+    <h2>Projects</h2>
+    <p class="sub">Selected work. Group projects are marked as such.</p>
+
+    <div class="group-label">Machine learning and data</div>
+    <div class="grid">
+      <article class="card">
+        <h3>Retail shelf monitoring with YOLO</h3>
+        <div class="meta">Anyone AI final project · team of 5 · 2026</div>
+        <p>FastAPI web app that detects products and empty shelf spaces in photos with a YOLO object-detection model. Rule-based post-processing on box geometry filters false positives and flags fully empty shelves. It returns an annotated image, a product count and stock-gap alerts.</p>
+        <div class="tags"><span class="tag">Ultralytics YOLO</span><span class="tag">OpenCV</span><span class="tag">FastAPI</span><span class="tag">Docker</span></div>
+        <span class="link" style="color:var(--muted)">Private team repository · code walkthrough on request</span>
+      </article>
+
+      <article class="card">
+        <h3>Soil clay prediction: machine learning vs. kriging</h3>
+        <div class="meta">R · machine learning and geostatistics</div>
+        <p>Predicts the clay fraction of 97 soil sites with Random Forest, SVM and GBM, and compares them with ordinary kriging. Every model uses the same 10-fold cross-validation. Random Forest reached RMSE 0.115 and R² 0.41; ordinary kriging, RMSE 0.118.</p>
+        <div class="tags"><span class="tag">R</span><span class="tag">Random Forest</span><span class="tag">SVM</span><span class="tag">GBM</span><span class="tag">Cross-validation</span><span class="tag">gstat</span></div>
+        <a class="link" href="https://github.com/rodrigochani/mafragh-soil-ml-kriging">Repository →</a>
+      </article>
+
+      <article class="card">
+        <h3>Crypto market comparator</h3>
+        <div class="meta">Python · data pipeline</div>
+        <p>Pulls 30 days of market data for 10 cryptocurrencies from the CoinGecko API, with retries and exponential backoff on rate limits. It stores averages in SQLite and builds an HTML comparison table.</p>
+        <div class="tags"><span class="tag">Python</span><span class="tag">REST API</span><span class="tag">SQLite</span><span class="tag">ETL</span></div>
+        <a class="link" href="https://github.com/rodrigochani/criptocomparador">Repository →</a>
+      </article>
+
+      <article class="card">
+        <h3>Hyperspectral denoising with Deep Image Prior</h3>
+        <div class="meta">Group project · University of Pavia, 2025</div>
+        <p>PyTorch re-implementation of HLF-DIP: an encoder–decoder fitted to a noisy hyperspectral cube with a Huber loss, with no clean training data. It reports mean PSNR across bands when a reference cube is available.</p>
+        <div class="tags"><span class="tag">PyTorch</span><span class="tag">Deep learning</span><span class="tag">Unsupervised</span></div>
+        <a class="link" href="https://github.com/rodrigochani/hlf_dip_hyperspectral_denoising">Repository →</a>
+      </article>
+    </div>
+
+    <div class="group-label">Geospatial and Earth observation</div>
+    <div class="grid">
+      <article class="card">
+        <h3>Wildfire burned-area mapping with Sentinel-2</h3>
+        <div class="meta">Course project, refactored · Córdoba, Argentina</div>
+        <p>Semi-automatic pipeline that maps burned areas from the dNBR index and compares it with a superpixel segmentation (SLIC) plus Gaussian Mixture Models, with download helpers and reusable functions.</p>
+        <div class="tags"><span class="tag">Sentinel-2</span><span class="tag">SLIC</span><span class="tag">GMM</span><span class="tag">rasterio</span></div>
+        <a class="link" href="https://github.com/rodrigochani/sentinel2_wildfire_pipeline">Repository →</a>
+      </article>
+
+      <article class="card">
+        <h3>Urban heat island in Milan and Berlin</h3>
+        <div class="meta">Group project · University of Pavia, 2025</div>
+        <p>Random Forest land-cover classification of Planet SkySat and PlanetScope imagery, trained from Copernicus Urban Atlas samples and related to Landsat land surface temperature at several resolutions.</p>
+        <div class="tags"><span class="tag">Random Forest</span><span class="tag">Planet</span><span class="tag">Landsat LST</span></div>
+        <a class="link" href="https://github.com/rodrigochani/planet_skysat_urban_landcover_rf">Repository →</a>
+      </article>
+
+      <article class="card">
+        <h3>Parallel Python on a SAOCOM SAR stack</h3>
+        <div class="meta">Course final project · HPC with Python, 2025</div>
+        <p>Benchmarks sequential and parallel implementations of an intensity pipeline (|S|², 4×4 multilook, crop, statistics) over a stack of SAOCOM SLC images.</p>
+        <div class="tags"><span class="tag">Python</span><span class="tag">HPC</span><span class="tag">MPI</span><span class="tag">GDAL</span></div>
+        <a class="link" href="https://github.com/rodrigochani/tp-hpc-sar-2025">Repository →</a>
+      </article>
+
+      <article class="card">
+        <h3>Lava flow simulation, La Palma</h3>
+        <div class="meta">Independent project · Python</div>
+        <p>Cellular-automaton lava flow simulator that runs on a synthetic hill or on the Copernicus GLO-30 surface model of La Palma. It is an educational model, with uncalibrated parameters.</p>
+        <div class="tags"><span class="tag">Python</span><span class="tag">Numerical simulation</span><span class="tag">DEM</span></div>
+        <a class="link" href="https://github.com/rodrigochani/lava_flow_simulation_palma">Repository →</a>
+      </article>
+    </div>
+    <p class="sub" style="margin-top:20px">More on <a href="https://github.com/rodrigochani">GitHub</a>, including PyQGIS automation tools and a full-stack web app (React, Express, MySQL).</p>
+  </div>
+</section>
+
+<section id="stack">
+  <div class="wrap">
+    <h2>Stack</h2>
+    <p class="sub">Tools I have used in projects, research or work.</p>
+    <div class="stack">
+      <div><h4>Languages and data</h4><p>Python, SQL, R, pandas, Git/GitHub</p></div>
+      <div><h4>Machine learning</h4><p>scikit-learn, Random Forest, SVM, deep learning (PyTorch), computer vision (YOLO, OpenCV)</p></div>
+      <div><h4>Apps and deployment</h4><p>FastAPI, Docker</p></div>
+      <div><h4>Geospatial</h4><p>QGIS, PyQGIS, ArcGIS, Google Earth Engine, GeoNode, GeoServer, SAR/InSAR (ISCE, MintPy)</p></div>
+    </div>
+  </div>
+</section>
+
+<section id="experience">
+  <div class="wrap">
+    <h2>Experience and education</h2>
+    <p class="sub">Full detail on <a href="https://www.linkedin.com/in/rodrigo-jos%C3%A9-chani-28b28b161/">LinkedIn</a>.</p>
+    <ul class="timeline">
+      <li><div class="when">2025 – 2026</div><div><strong>Machine Learning Engineer program and LLM-Based Apps specialization · Anyone AI</strong><span>Applied training in ML pipelines, computer vision and LLM-based applications.</span></div></li>
+      <li><div class="when">2026</div><div><strong>University Diploma in Data Science, Machine Learning and Applications · Universidad Nacional de Córdoba</strong><span>Statistical learning, machine learning and applied Python.</span></div></li>
+      <li><div class="when">2024 – 2026</div><div><strong>MSc fellow, Spatial Information Applications · CONAE / Universidad Nacional de Córdoba</strong><span>Coursework completed; thesis in progress. Python workflows for Earth observation data.</span></div></li>
+      <li><div class="when">2025</div><div><strong>Research intern (MAECI fellowship) · CNR-IREA, Naples</strong><span>SAR time-series processing with SBAS, ISCE and MintPy.</span></div></li>
+      <li><div class="when">2017 – 2023</div><div><strong>GIS Technician · Government of Tucumán</strong><span>Spatial analysis, geodatabases, and GIS automation with Python and PyQGIS.</span></div></li>
+      <li><div class="when">2008 – 2023</div><div><strong>Geologist (UNT) · University Technician in Programming (UTN)</strong></div></li>
+    </ul>
+  </div>
+</section>
+
+<section id="contact">
+  <div class="wrap">
+    <h2>Contact</h2>
+    <p class="sub">Looking for Data Scientist, Machine Learning Engineer, AI Engineer or Data Analyst roles, remote or hybrid.</p>
+    <div class="btns">
+      <a class="btn primary" href="mailto:rodrigochani89@gmail.com">rodrigochani89@gmail.com</a>
+      <a class="btn" href="https://www.linkedin.com/in/rodrigo-jos%C3%A9-chani-28b28b161/">LinkedIn</a>
+      <a class="btn" href="https://github.com/rodrigochani">GitHub</a>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">© 2026 Rodrigo José Chani</div>
+</footer>
+
+</body>
+</html>
